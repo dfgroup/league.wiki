@@ -1,5 +1,6 @@
 # Welcome to the league wiki!
 The League module relies on special entities: players, games and calculations over the games stored on each game and table information.
+
 ## Entities
 * Players
 * Games
@@ -7,6 +8,7 @@ The League module relies on special entities: players, games and calculations ov
 * Teams
 * Clubs
 * Events
+
 Other supporting information is stored on nodes for flexibility.
 ## Methods
 * Calculate game results
