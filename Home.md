@@ -1,4 +1,3 @@
-# Welcome to the league wiki!
 The League module relies on special entities: players, games and calculations over the games stored on each game and table information.
 
 ## Entities
